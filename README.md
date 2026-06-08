@@ -459,7 +459,7 @@ Upcoming:
 
 **Authentic Gujarat**
 
-Preserving Gujarat’s culture through technology. 🌿
+Preserving Gujarat’s culture through technology. 
 
 ---
 
